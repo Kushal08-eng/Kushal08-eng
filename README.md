@@ -53,7 +53,8 @@
 
 🧩 &nbsp;**350+ LeetCode problems** solved — Arrays, Trees, Graphs, DP, Backtracking
 
-🛠️ &nbsp;Currently building **[SAMS](https://github.com/Kushal08-eng/SAMS)** & **[QueueBite](https://github.com/Kushal08-eng/QueueBite)**
+<!-- Once QueueBite is pushed, make it a link again: [QueueBite](https://github.com/Kushal08-eng/QueueBite) -->
+🛠️ &nbsp;Currently building **[SAMS](https://github.com/Kushal08-eng/SAMS)** & **QueueBite** *(repo coming soon)*
 
 🎯 &nbsp;Preparing for **SDE internships** — open to exciting opportunities
 
@@ -144,8 +145,11 @@
     </td>
     <!-- ============ PROJECT CARD 2 : QUEUEBITE ============ -->
     <td width="50%" valign="top">
-      <h3 align="center">🍔 <a href="https://github.com/Kushal08-eng/QueueBite">QueueBite</a></h3>
+      <!-- QueueBite repo is not pushed yet. Once you push it, restore the link:
+           <h3 align="center">🍔 <a href="https://github.com/Kushal08-eng/QueueBite">QueueBite</a></h3> -->
+      <h3 align="center">🍔 QueueBite</h3>
       <p align="center"><em>Canteen Pre-Ordering Platform</em></p>
+      <p align="center"><img src="https://img.shields.io/badge/🚧_Repo_coming_soon-f0b429?style=flat-square&labelColor=0d1117" alt="Coming soon" /></p>
       <p align="center">
         <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933" />
@@ -162,9 +166,11 @@
         <li>👨‍🍳 <b>Live kitchen dashboard</b> for staff</li>
       </ul>
       <p align="center">
-        <!-- REPLACE: add your live demo URL in the href below -->
-        <a href="#"><img src="https://img.shields.io/badge/🔗_View_Demo-39d0d8?style=for-the-badge&labelColor=0d1117" /></a>
-        <a href="https://github.com/Kushal08-eng/QueueBite"><img src="https://img.shields.io/badge/⭐_Star_this_repo-58a6ff?style=for-the-badge&labelColor=0d1117" /></a>
+        <!-- REPLACE: add your live demo URL in the href below once deployed -->
+        <a href="#"><img src="https://img.shields.io/badge/🔗_Demo_coming_soon-39d0d8?style=for-the-badge&labelColor=0d1117" /></a>
+        <!-- Once the repo is pushed, replace the badge below with:
+        <a href="https://github.com/Kushal08-eng/QueueBite"><img src="https://img.shields.io/badge/⭐_Star_this_repo-58a6ff?style=for-the-badge&labelColor=0d1117" /></a> -->
+        <img src="https://img.shields.io/badge/⭐_Launching_soon-58a6ff?style=for-the-badge&labelColor=0d1117" />
       </p>
     </td>
   </tr>
@@ -177,13 +183,21 @@
 <!-- ===================== GITHUB STATS ===================== -->
 ## 📊 GitHub Analytics
 
+<!-- NOTE: github-readme-stats.vercel.app (the popular stats card) is often
+     rate-limited (HTTP 503) and fails to render. These summary cards are a
+     reliable alternative that pulls the same data. -->
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kushal08-eng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=39d0d8&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kushal08-eng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kushal08-eng&theme=tokyonight" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kushal08-eng&theme=tokyonight" alt="Top languages by repo" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kushal08-eng&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=39d0d8&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kushal08-eng&theme=tokyonight" alt="Most committed languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kushal08-eng&theme=tokyonight&utcOffset=5.5" alt="Commit time distribution (IST)" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Kushal08-eng&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=39d0d8&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -203,9 +217,9 @@
 
 <br/><br/>
 
-<!-- REPLACE: put your LeetCode username below (instead of YOUR_LEETCODE_USERNAME)
-     to render a live LeetCode stats card. Delete this <img> if you prefer not to. -->
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats card" />
+<a href="https://leetcode.com/u/J0kK2QeUbs/">
+  <img src="https://leetcard.jacoblin.cool/J0kK2QeUbs?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats card" />
+</a>
 
 <br/><br/>
 
