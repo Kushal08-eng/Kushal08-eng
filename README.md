@@ -196,8 +196,11 @@
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kushal08-eng&theme=tokyonight&utcOffset=5.5" alt="Commit time distribution (IST)" />
 </p>
 
+<!-- NOTE: the official streak server (streak-stats.demolab.com) is overloaded
+     and too slow for GitHub's image proxy, so this uses a fast Vercel mirror.
+     If this mirror ever dies, swap the domain back to streak-stats.demolab.com -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Kushal08-eng&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=39d0d8&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Kushal08-eng&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=39d0d8&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub streak" />
 </p>
 
 <p align="center">
